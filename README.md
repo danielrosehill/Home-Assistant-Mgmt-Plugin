@@ -37,6 +37,13 @@ This plugin follows the [`rudder:plugin-data-storage`](https://github.com/daniel
 - **User config** lives at `${CLAUDE_USER_DATA:-${XDG_DATA_HOME:-$HOME/.local/share}/claude-plugins}/home-assistant-mgmt/config.json`.
 - **Secrets** (long-lived access token) are never stored in the config — only a *reference* to where they live (1Password item, env var, file path). Skills resolve the reference at runtime.
 
+## Complementary plugins
+
+- [`ha-alarmo`](https://github.com/danielrosehill/HA-Alarmo-Plugin): Alarmo alarm for HA: sensors, sirens, users, arm
+- [`ha-device-metadata`](https://github.com/danielrosehill/HA-Device-Metadata-Plugin): HA device inventory: install, auto-scan, fill metadata
+- [`mqtt-observability`](https://github.com/danielrosehill/mqtt-observability-plugin): Observe and interact with an MQTT broker — monitor all payloads, watch a specific topic, and publish messages
+- [`zigbee-home-maintenance`](https://github.com/danielrosehill/Claude-Zigbee-Home-Maintenance-Plugin): Maintain a home Zigbee network — onboard MQTT broker, coordinator (SMLight / Sonoff / ConBee / etc.), and Home Assistant
+
 ## License
 
 MIT
