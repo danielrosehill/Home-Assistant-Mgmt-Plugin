@@ -1,6 +1,6 @@
 ---
 name: complementary-plugins
-description: List and install plugins that complement home-assistant-mgmt: mqtt-observability, zigbee-home-maintenance.
+description: List and install plugins that complement home-assistant-mgmt: smart-home (MQTT observability and Zigbee network maintenance).
 ---
 
 # Complementary plugins
@@ -9,8 +9,7 @@ Plugins that split a job with `home-assistant-mgmt` or hand work to and from it.
 
 | Plugin | Marketplace | What it adds | Repo |
 |--------|-------------|--------------|------|
-| `mqtt-observability` | `danielrosehill` | Observe and interact with an MQTT broker — monitor all payloads, watch a specific topic, and publish messages | https://github.com/danielrosehill/mqtt-observability-plugin |
-| `zigbee-home-maintenance` | `danielrosehill` | Maintain a home Zigbee network — onboard MQTT broker, coordinator (SMLight / Sonoff / ConBee / etc.), and Home Assistant | https://github.com/danielrosehill/Claude-Zigbee-Home-Maintenance-Plugin |
+| `smart-home` | `danielrosehill` | Observe and interact with an MQTT broker (monitor all payloads, watch a topic, publish, `/smart-home:mqtt-setup`) and maintain a home Zigbee network (`zigbee-onboard`: MQTT broker, coordinator such as SMLight / Sonoff / ConBee, Home Assistant) | https://github.com/danielrosehill/Claude-Smart-Home-Plugin |
 
 ## Procedure
 
@@ -18,8 +17,7 @@ Plugins that split a job with `home-assistant-mgmt` or hand work to and from it.
 2. For each one the user wants, install it:
    ```bash
    claude plugins marketplace add danielrosehill/Claude-Code-Plugins   # once per machine
-   claude plugins install mqtt-observability@danielrosehill
-   claude plugins install zigbee-home-maintenance@danielrosehill
+   claude plugins install smart-home@danielrosehill
    ```
 3. If the user's setup discovers skills on demand instead of installing plugins (a skills catalogue or
    gateway), say so and don't install: search the catalogue for the plugin name instead.
@@ -27,4 +25,4 @@ Plugins that split a job with `home-assistant-mgmt` or hand work to and from it.
 ## How they fit
 
 - home-assistant-mgmt administers Home Assistant, including the Alarmo alarm and the Device Metadata inventory.
-- zigbee-home-maintenance runs the coordinator and broker, mqtt-observability watches the payloads, home-assistant-mgmt consumes the entities.
+- smart-home runs the Zigbee coordinator and broker and watches the MQTT payloads, home-assistant-mgmt consumes the entities.

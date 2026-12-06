@@ -51,7 +51,7 @@ claude plugins install home-assistant-mgmt@danielrosehill
 
 ## Storage convention
 
-This plugin follows the [`rudder:plugin-data-storage`](https://github.com/danielrosehill/Claude-Rudder) convention:
+This plugin follows the [`flow-control:plugin-data-storage`](https://github.com/danielrosehill/Flow-Control) convention:
 
 - **Plugin code** lives at the install path (read-only, replaced on update).
 - **User config** lives at `${CLAUDE_USER_DATA:-${XDG_DATA_HOME:-$HOME/.local/share}/claude-plugins}/home-assistant-mgmt/config.json`.
@@ -59,8 +59,7 @@ This plugin follows the [`rudder:plugin-data-storage`](https://github.com/daniel
 
 ## Complementary plugins
 
-- [`mqtt-observability`](https://github.com/danielrosehill/mqtt-observability-plugin): Observe and interact with an MQTT broker — monitor all payloads, watch a specific topic, and publish messages
-- [`zigbee-home-maintenance`](https://github.com/danielrosehill/Claude-Zigbee-Home-Maintenance-Plugin): Maintain a home Zigbee network — onboard MQTT broker, coordinator (SMLight / Sonoff / ConBee / etc.), and Home Assistant
+- [`smart-home`](https://github.com/danielrosehill/Claude-Smart-Home-Plugin): Observe and interact with an MQTT broker (monitor all payloads, watch a topic, publish) and maintain a home Zigbee network (onboard MQTT broker, coordinator such as SMLight / Sonoff / ConBee, and Home Assistant)
 
 ## Absorbed plugins
 
